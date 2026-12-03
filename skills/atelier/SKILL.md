@@ -33,6 +33,8 @@ Follow the user's prompt, medium, and constraints. For an open-ended session, fi
 
 Use the existing studio at `http://127.0.0.1:5173/` or start `npm run dev` in the checkout. Keep it visible when the user wants to watch. Use supported browser controls and actual screenshots. If computer use is unavailable, explain that limitation and preserve the plan; do not claim to have visually inspected the painting.
 
+Resolve the installed Browser plugin location afresh at startup; versioned cache paths in old automation memory can disappear after an app update. Use the current bundle's documented `setupBrowserRuntime`, retain its returned `agent`, and discover browsers with `agent.browsers.list()` rather than assuming a browser ID. Select the available in-app browser, read its documentation, and reuse an existing studio tab or create one when the tab list is empty. Verify access by opening the studio and inspecting its current UI without clearing, replaying, or broadcasting. Browser discovery alone does not verify studio access. An empty browser list is a current-run blocker, not a durable fact to carry into later runs; follow the installed bootstrap troubleshooting guidance and report the limitation if it remains unavailable. Never substitute a different control mechanism to bypass unavailable browser access.
+
 ## Paint by looking
 
 ### Owner authorization for the complete Atelier workflow
