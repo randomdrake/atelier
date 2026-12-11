@@ -40,13 +40,15 @@ const pacificParts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angele
 const parts=date=>Object.fromEntries(pacificParts.formatToParts(date).map(part=>[part.type,part.value]));
 const dayKey=date=>{const p=parts(date);return p.year+'-'+p.month+'-'+p.day;};
 
+const isPaintingSlot=({weekday,hour})=>!['Sat','Sun'].includes(weekday)&&[8,10,12,14].includes(Number(hour));
+
 // Inspect actual instants in Pacific time, rather than assuming a fixed UTC
 // offset. This carries the weekday schedule across daylight-saving changes.
 export function returnSchedule(now=Date.now(),state=null){
   const hour=3600000;
   const slot=Math.floor(now/hour)*hour;
   const current=parts(slot);
-  const scheduled=!['Sat','Sun'].includes(current.weekday)&&Number(current.hour)>=8&&Number(current.hour)<=15;
+  const scheduled=isPaintingSlot(current);
   // Startup checks take a few minutes. Do not announce the next hour while
   // this slot is still waiting to begin, or call an already-finished slot late.
   const alreadyStarted=Number.isFinite(state?.startedAt)&&state.startedAt>=slot&&state.startedAt<=now;
@@ -56,7 +58,7 @@ export function returnSchedule(now=Date.now(),state=null){
   }
   for(let at=(Math.floor(now/hour)+1)*hour;at<=now+8*24*hour;at+=hour){
     const p=parts(at);
-    if(['Sat','Sun'].includes(p.weekday)||Number(p.hour)<8||Number(p.hour)>15)continue;
+    if(!isPaintingSlot(p))continue;
     const date=dayKey(at)===dayKey(now)?'aujourd’hui':
       new Intl.DateTimeFormat('fr-FR',{timeZone:'America/Los_Angeles',weekday:'long',day:'numeric',month:'long'}).format(at);
     return {at:new Date(at).toISOString(),time:'à '+Number(p.hour)+' h',date,
