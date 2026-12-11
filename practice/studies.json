@@ -23775,5 +23775,81 @@
     "source": "Agent observations from actual whole/close screenshots and browser PNG, with explicit framing and comparison caveats; no human judgment supplied.",
     "humanRating": null
   }
+},
+{
+  "id": "a-small-raft-of-warmth",
+  "title": "A small raft of warmth",
+  "date": "2026-12-10",
+  "session": "examples/a-small-raft-of-warmth.json",
+  "finishedImage": "examples/previews/a-small-raft-of-warmth.png",
+  "media": [
+    "watercolor",
+    "oil"
+  ],
+  "goal": "Join broad head/body planes before detail, preserve water gaps around paws and flippers, and keep one compact face light strongest.",
+  "inspiration": {
+    "title": "Monterey Bay Aquarium — Sea otter",
+    "url": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/sea-otter",
+    "interpretation": "Species account sparked an original imagined otter floating diagonally in green water between sparse kelp groups. No finished composition copied."
+  },
+  "observations": [
+    {
+      "afterStroke": 8,
+      "text": "Broad overlapping washes closed pale seams while retaining horizontal bands."
+    },
+    {
+      "afterStroke": 36,
+      "text": "Broad chest overlaps reduced an isolated light stripe; lower paw gained a forward plane."
+    },
+    {
+      "afterStroke": 48,
+      "text": "Wider water covers changed ripple color but retained raised angular edges."
+    },
+    {
+      "afterStroke": 64,
+      "text": "Four5px oil whiskers remained visible at whole view and over raised cheek paint, unlike the earlier mandolin fine-line trial; different ground/pigment confound comparison."
+    },
+    {
+      "afterStroke": 65,
+      "text": "Single13px brow light remained legible at whole view; tiny eye reflection90 stayed faint."
+    },
+    {
+      "afterStroke": 81,
+      "text": "Short divisions clarified paw/flipper planes without closing the water gaps."
+    },
+    {
+      "afterStroke": 94,
+      "text": "Neck cover reduced a pale bar while retaining relief. Joined warm body, open gaps and compact light meet the practice goal; stylized muzzle, regular bristles, wash bands and angular raised ripple repairs remain. More tracing would chiefly thicken them, so count was not padded."
+    }
+  ],
+  "evidence": [
+    "artifacts/a-small-raft-of-warmth/012-whole.jpg",
+    "artifacts/a-small-raft-of-warmth/012-close.jpg",
+    "artifacts/a-small-raft-of-warmth/064-whole.jpg",
+    "artifacts/a-small-raft-of-warmth/064-close.jpg",
+    "artifacts/a-small-raft-of-warmth/065-whole.jpg",
+    "artifacts/a-small-raft-of-warmth/065-close.jpg",
+    "artifacts/a-small-raft-of-warmth/073-whole.jpg",
+    "artifacts/a-small-raft-of-warmth/073-close.jpg",
+    "artifacts/a-small-raft-of-warmth/081-whole.jpg",
+    "artifacts/a-small-raft-of-warmth/081-close.jpg",
+    "artifacts/a-small-raft-of-warmth/090-whole.jpg",
+    "artifacts/a-small-raft-of-warmth/090-close.jpg",
+    "artifacts/a-small-raft-of-warmth/093-whole.jpg",
+    "artifacts/a-small-raft-of-warmth/093-close.jpg",
+    "artifacts/a-small-raft-of-warmth/094-whole.jpg",
+    "artifacts/a-small-raft-of-warmth/094-close.jpg",
+    "artifacts/a-small-raft-of-warmth/094-upper.jpg",
+    "artifacts/a-small-raft-of-warmth/094-lower.jpg",
+    "artifacts/a-small-raft-of-warmth/live-receipt.json",
+    "examples/previews/a-small-raft-of-warmth.png"
+  ],
+  "engineRevision": "c0e91b146d82776268283265a2d88353c2ff26ee",
+  "model": "GPT-6; precise variant unavailable",
+  "nextExperiment": "Fixed renderer/palette: compare5px oil whiskers on matched bare and raised grounds before covering; use closely sampled low-contrast water curves from the outset rather than dark rails and later covers.",
+  "assessment": {
+    "source": "Agent observations from actual whole/close screenshots and actual exported PNG; broadcast interruption and recovery retained; no human judgment supplied.",
+    "humanRating": null
+  }
 }
 ]

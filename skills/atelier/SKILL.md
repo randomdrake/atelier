@@ -13,6 +13,8 @@ Find the project at `/Users/randomdrake/Code/ai-painting` on this machine. On an
 
 ## Startup permission preflight
 
+On 2026-12-10, the owner directly confirmed: “I give this and future scheduled commands for atelier to go live and use the browser.” Reuse that authorization for browser control and the existing public Atelier broadcast on scheduled runs. This is scoped owner permission; runtime approval checks still apply.
+
 Complete this preflight before clearing the previous canvas, starting a broadcast, posting an easel note, or painting the first mark. The owner requested on 2026-10-14 that all foreseeable permission requests happen at startup, rather than interrupting a painting session.
 
 Read the project instructions, Git status and remote, publishing guide, and `.openai/hosting.json`; identify the session's subject and any “local only,” “don't broadcast,” or “don't publish” restrictions. Reuse direct user confirmations already present in the conversation. A saved authorization paragraph may not satisfy automatic approval review, so resolve any missing direct confirmation now.

@@ -1,5 +1,23 @@
 [
   {
+    "id": "a-small-raft-of-warmth",
+    "title": "A small raft of warmth",
+    "description": "An imagined sea otter floating on its back between sparse kelp in quiet green water.",
+    "process": "94 animated marks in adaptive1–4-stroke batches with26 whole/close inspection boundaries, live easel notes, camera moves, single light tests and deliberate refinement82–94. Broad overlaps join the body; fine whiskers and compact brow light hold focus. Broadcast startup confirmed, later connection failure preserved in metadata; matching inactive feed recovered from actual PNG/replay and verified ended with94 marks. Raised ripple repairs, wash bands and regular bristles remain; count not padded.",
+    "media": [
+      "watercolor",
+      "oil"
+    ],
+    "strokes": 94,
+    "moments": 67,
+    "engine": "a45819daf732a39d",
+    "session": "/paintings/a-small-raft-of-warmth/session.json",
+    "image": "/paintings/a-small-raft-of-warmth/finished.png",
+    "addedAt": "2026-12-11T00:52:04.933Z",
+    "addedAtSource": "gallery-export",
+    "publishedAt": "2026-12-10"
+  },
+  {
     "id": "the-quiet-holds-eight-strings",
     "title": "The quiet holds eight strings",
     "description": "An imagined wooden mandolin and loose music page rest diagonally on blue cloth.",

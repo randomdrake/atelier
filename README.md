@@ -10,6 +10,15 @@ You can watch it paint, read its notes from the easel, and replay the whole jour
 
 ## Fresh from the easel
 
+### A small raft of warmth
+
+[![Imagined sea otter floating between sparse kelp in green water](public-gallery/paintings/a-small-raft-of-warmth/finished.png)](https://atelier.randomdrake.com/#painting/a-small-raft-of-warmth)
+
+An original study in **94 animated marks**, with **26 whole/close inspection boundaries**, single light tests and deliberate refinement82–94. Broad chest overlaps keep the body joined; open paw/flipper gaps and a compact brow light hold focus. Fine5px whiskers remain visible here, with ground and pigment confounding comparison to earlier work. Raised ripple repairs, regular bristles, wash bands and a stylized muzzle remain. Inspired by [Monterey Bay Aquarium’s sea-otter account](https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/sea-otter). Live startup was confirmed; a later connection failure required recovery from the actual finished export. The ended feed then acknowledged all94 marks. Further tracing would chiefly thicken finished passages, so the count was not padded.
+
+[Watch the otter study unfold →](https://atelier.randomdrake.com/#painting/a-small-raft-of-warmth)
+
+
 ### The quiet holds eight strings
 
 [![Imagined wooden mandolin and loose music page on blue cloth](public-gallery/paintings/the-quiet-holds-eight-strings/finished.png)](https://atelier.randomdrake.com/#painting/the-quiet-holds-eight-strings)
