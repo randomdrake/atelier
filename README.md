@@ -10,6 +10,14 @@ You can watch it paint, read its notes from the easel, and replay the whole jour
 
 ## Fresh from the easel
 
+### The kettle keeps the morning — December study
+
+[![Blue enamel kettle on rust cloth](public-gallery/paintings/the-kettle-keeps-the-morning-december/finished.png)](https://atelier.randomdrake.com/#painting/the-kettle-keeps-the-morning-december)
+
+An original imagined kitchen still life in **44 animated marks**, with **11 whole/close inspection boundaries**, live notes and final refinement41–44. Broad planes join the body and preserve the open handle; one short shoulder light leads. Covers muted a base stripe but widened raised cloth patches. Faceted turns, regular bristles and wash bands remain. Broadcast ended with all44 marks acknowledged.
+
+[Replay the December study](https://atelier.randomdrake.com/#painting/the-kettle-keeps-the-morning-december)
+
 ### A small raft of warmth
 
 [![Imagined sea otter floating between sparse kelp in green water](public-gallery/paintings/a-small-raft-of-warmth/finished.png)](https://atelier.randomdrake.com/#painting/a-small-raft-of-warmth)

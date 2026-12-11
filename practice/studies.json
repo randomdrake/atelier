@@ -23851,5 +23851,65 @@
     "source": "Agent observations from actual whole/close screenshots and actual exported PNG; broadcast interruption and recovery retained; no human judgment supplied.",
     "humanRating": null
   }
+},
+{
+  "id": "the-kettle-keeps-the-morning-december",
+  "title": "The kettle keeps the morning",
+  "date": "2026-12-11",
+  "session": "examples/the-kettle-keeps-the-morning-december.json",
+  "finishedImage": "examples/previews/the-kettle-keeps-the-morning-december.png",
+  "media": [
+    "watercolor",
+    "oil"
+  ],
+  "goal": "Joined broad body planes, open handle gap, one compact shoulder light.",
+  "inspiration": {
+    "title": "The ordinary kitchen kettle",
+    "interpretation": "Original imagined blue enamel kettle on rust cloth; everyday object as inspiration, no source composition copied."
+  },
+  "observations": [
+    {
+      "afterStroke": 8,
+      "text": "Broad watercolor overlaps joined bare cloth seams while retaining wash bands."
+    },
+    {
+      "afterStroke": 20,
+      "text": "Broad light planes separated left body from right shadow without opening holes."
+    },
+    {
+      "afterStroke": 28,
+      "text": "Blue cover shortened pale shoulder line; broad cloth corrections widened raised patches."
+    },
+    {
+      "afterStroke": 32,
+      "text": "Adjacent oil planes incorporated isolated rails in color but retained raised relief."
+    },
+    {
+      "afterStroke": 44,
+      "text": "Final blue covers muted a distracting base reflection; one short shoulder accent leads. Open handle gap and joined body meet goal. Faceted arch/spout, regular bristles, wash bands and raised cloth repairs remain. Further covers chiefly widen repairs; stopped without padding count."
+    }
+  ],
+  "evidence": [
+    "artifacts/the-kettle-keeps-the-morning/8-whole.jpg",
+    "artifacts/the-kettle-keeps-the-morning/8-close.jpg",
+    "artifacts/the-kettle-keeps-the-morning/20-whole.jpg",
+    "artifacts/the-kettle-keeps-the-morning/20-close.jpg",
+    "artifacts/the-kettle-keeps-the-morning/28-whole.jpg",
+    "artifacts/the-kettle-keeps-the-morning/28-close.jpg",
+    "artifacts/the-kettle-keeps-the-morning/32-whole.jpg",
+    "artifacts/the-kettle-keeps-the-morning/32-close.jpg",
+    "artifacts/the-kettle-keeps-the-morning/40-whole.jpg",
+    "artifacts/the-kettle-keeps-the-morning/40-close.jpg",
+    "artifacts/the-kettle-keeps-the-morning/44-whole.jpg",
+    "artifacts/the-kettle-keeps-the-morning/44-close.jpg",
+    "examples/previews/the-kettle-keeps-the-morning.png"
+  ],
+  "engineRevision": "4c2c1bebe9a464883c30a9dab649e68eed2e79c1",
+  "model": "GPT-6; precise variant unknown",
+  "nextExperiment": "Fixed palette/renderer: compare low-contrast cloth folds laid initially against covers over raised oil; use more sampled points for a curved handle.",
+  "assessment": {
+    "source": "Agent observations from actual whole/close screenshots; no human judgment supplied.",
+    "humanRating": null
+  }
 }
 ]
