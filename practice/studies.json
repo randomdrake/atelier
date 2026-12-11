@@ -23911,5 +23911,52 @@
     "source": "Agent observations from actual whole/close screenshots; no human judgment supplied.",
     "humanRating": null
   }
+},
+{
+  "id": "rain-folded-away",
+  "title": "Rain folded away",
+  "date": "2026-12-11",
+  "session": "examples/rain-folded-away.json",
+  "finishedImage": "examples/previews/rain-folded-away.png",
+  "media": [
+    "watercolor",
+    "oil",
+    "acrylic"
+  ],
+  "goal": "Quiet broad shadow planes before a compact wet highlight; preserve hooked handle opening.",
+  "inspiration": {
+    "title": "An ordinary umbrella after rain",
+    "interpretation": "Original imagined folded red umbrella diagonally on cool pavement; no composition copied."
+  },
+  "observations": [
+    {
+      "afterStroke": 8,
+      "text": "Overlapping watercolor passes closed bright seams; wash bands remain."
+    },
+    {
+      "afterStroke": 28,
+      "text": "Short warm light survived whole view; oil covers widened pavement ridges."
+    },
+    {
+      "afterStroke": 32,
+      "text": "Acrylic covers also retained raised ridges; layered uncontrolled comparison."
+    },
+    {
+      "afterStroke": 42,
+      "text": "Red overlaps shortened the light. Joined folds and open hook read clearly. Faceted handle, regular bristles and raised pavement repairs remain; further covers chiefly widen them."
+    }
+  ],
+  "evidence": [
+    "examples/previews/rain-folded-away.png",
+    "artifacts/red-umbrella/42-Whole painting.jpg",
+    "artifacts/red-umbrella/42-Close view.jpg"
+  ],
+  "engineRevision": "2d2aa09472592b6ea6c49f3afe007a07e9fbf44c",
+  "model": "GPT-6; precise variant unknown",
+  "nextExperiment": "Fixed palette and renderer: matched low-contrast acrylic and oil pavement joints on bare ground, then matched covers; compare exported PNG relief.",
+  "assessment": {
+    "source": "Agent observations from actual whole/close screenshots and full actual PNG; no human judgment supplied.",
+    "humanRating": null
+  }
 }
 ]

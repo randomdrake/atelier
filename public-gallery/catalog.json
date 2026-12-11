@@ -1,5 +1,24 @@
 [
   {
+    "id": "rain-folded-away",
+    "title": "Rain folded away",
+    "description": "An imagined folded red umbrella on cool pavement after rain.",
+    "process": "42 animated marks in small batches with eleven whole/close review boundaries, live easel notes and deliberate refinement37–42. Covers changed color while retaining raised pavement relief.",
+    "media": [
+      "watercolor",
+      "oil",
+      "acrylic"
+    ],
+    "strokes": 42,
+    "moments": 25,
+    "engine": "a45819daf732a39d",
+    "session": "/paintings/rain-folded-away/session.json",
+    "image": "/paintings/rain-folded-away/finished.png",
+    "addedAt": "2026-12-11T20:09:35.869Z",
+    "addedAtSource": "gallery-export",
+    "publishedAt": "2026-12-11"
+  },
+  {
     "id": "the-kettle-keeps-the-morning-december",
     "title": "The kettle keeps the morning",
     "description": "A new December study of a blue enamel kettle on rust cloth.",
