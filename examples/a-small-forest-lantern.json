@@ -1,0 +1,1487 @@
+{
+  "version": 2,
+  "width": 900,
+  "height": 620,
+  "title": "A small forest lantern",
+  "strokes": [
+    {
+      "medium": "watercolor",
+      "color": "#657a70",
+      "size": 150,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.08,
+          0.2,
+          0.7
+        ],
+        [
+          0.45,
+          0.18,
+          0.7
+        ],
+        [
+          0.9,
+          0.22,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "watercolor",
+      "color": "#526b62",
+      "size": 160,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.08,
+          0.4,
+          0.7
+        ],
+        [
+          0.5,
+          0.38,
+          0.7
+        ],
+        [
+          0.9,
+          0.4,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "watercolor",
+      "color": "#77835c",
+      "size": 160,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.07,
+          0.68,
+          0.7
+        ],
+        [
+          0.5,
+          0.67,
+          0.7
+        ],
+        [
+          0.92,
+          0.7,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "watercolor",
+      "color": "#677653",
+      "size": 150,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.06,
+          0.87,
+          0.7
+        ],
+        [
+          0.5,
+          0.86,
+          0.7
+        ],
+        [
+          0.94,
+          0.87,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "watercolor",
+      "color": "#60776a",
+      "size": 160,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.07,
+          0.3,
+          0.7
+        ],
+        [
+          0.5,
+          0.29,
+          0.7
+        ],
+        [
+          0.93,
+          0.3,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "watercolor",
+      "color": "#6b7c60",
+      "size": 160,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.06,
+          0.52,
+          0.7
+        ],
+        [
+          0.5,
+          0.52,
+          0.7
+        ],
+        [
+          0.93,
+          0.53,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "watercolor",
+      "color": "#70815a",
+      "size": 150,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.07,
+          0.78,
+          0.7
+        ],
+        [
+          0.5,
+          0.76,
+          0.7
+        ],
+        [
+          0.93,
+          0.78,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "watercolor",
+      "color": "#526451",
+      "size": 120,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.26,
+          0.73,
+          0.7
+        ],
+        [
+          0.5,
+          0.77,
+          0.7
+        ],
+        [
+          0.73,
+          0.72,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#463a2e",
+      "size": 130,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.42,
+          0.7,
+          0.7
+        ],
+        [
+          0.45,
+          0.53,
+          0.7
+        ],
+        [
+          0.49,
+          0.32,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#554231",
+      "size": 130,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.55,
+          0.7,
+          0.7
+        ],
+        [
+          0.56,
+          0.5,
+          0.7
+        ],
+        [
+          0.52,
+          0.3,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#594632",
+      "size": 130,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.42,
+          0.66,
+          0.7
+        ],
+        [
+          0.5,
+          0.72,
+          0.7
+        ],
+        [
+          0.6,
+          0.65,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#6c5036",
+      "size": 110,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.43,
+          0.58,
+          0.7
+        ],
+        [
+          0.48,
+          0.42,
+          0.7
+        ],
+        [
+          0.51,
+          0.28,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#624a33",
+      "size": 125,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.49,
+          0.38,
+          0.7
+        ],
+        [
+          0.5,
+          0.55,
+          0.7
+        ],
+        [
+          0.51,
+          0.68,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#85603b",
+      "size": 65,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.46,
+          0.43,
+          0.7
+        ],
+        [
+          0.49,
+          0.47,
+          0.7
+        ],
+        [
+          0.53,
+          0.44,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#805b38",
+      "size": 70,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.4,
+          0.56,
+          0.7
+        ],
+        [
+          0.45,
+          0.6,
+          0.7
+        ],
+        [
+          0.5,
+          0.56,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#705035",
+      "size": 70,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.51,
+          0.58,
+          0.7
+        ],
+        [
+          0.56,
+          0.62,
+          0.7
+        ],
+        [
+          0.6,
+          0.57,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#a27b4a",
+      "size": 44,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.465,
+          0.36,
+          0.7
+        ],
+        [
+          0.49,
+          0.39,
+          0.7
+        ],
+        [
+          0.52,
+          0.36,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#987044",
+      "size": 48,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.42,
+          0.48,
+          0.7
+        ],
+        [
+          0.45,
+          0.52,
+          0.7
+        ],
+        [
+          0.49,
+          0.49,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#967044",
+      "size": 48,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.48,
+          0.55,
+          0.7
+        ],
+        [
+          0.51,
+          0.59,
+          0.7
+        ],
+        [
+          0.55,
+          0.55,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#91683e",
+      "size": 50,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.4,
+          0.65,
+          0.7
+        ],
+        [
+          0.44,
+          0.69,
+          0.7
+        ],
+        [
+          0.48,
+          0.65,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#80603e",
+      "size": 35,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.53,
+          0.43,
+          0.7
+        ],
+        [
+          0.56,
+          0.46,
+          0.7
+        ],
+        [
+          0.585,
+          0.43,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#785637",
+      "size": 40,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.55,
+          0.64,
+          0.7
+        ],
+        [
+          0.58,
+          0.67,
+          0.7
+        ],
+        [
+          0.61,
+          0.63,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#a58150",
+      "size": 28,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.49,
+          0.28,
+          0.7
+        ],
+        [
+          0.51,
+          0.3,
+          0.7
+        ],
+        [
+          0.53,
+          0.29,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#b38b56",
+      "size": 25,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.44,
+          0.48,
+          0.7
+        ],
+        [
+          0.455,
+          0.49,
+          0.7
+        ],
+        [
+          0.475,
+          0.485,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#83915c",
+      "size": 42,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.23,
+          0.74,
+          0.7
+        ],
+        [
+          0.29,
+          0.69,
+          0.7
+        ],
+        [
+          0.36,
+          0.73,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#72864f",
+      "size": 38,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.63,
+          0.75,
+          0.7
+        ],
+        [
+          0.69,
+          0.7,
+          0.7
+        ],
+        [
+          0.78,
+          0.72,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#9a9d63",
+      "size": 28,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.18,
+          0.81,
+          0.7
+        ],
+        [
+          0.25,
+          0.77,
+          0.7
+        ],
+        [
+          0.31,
+          0.8,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#627644",
+      "size": 35,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.7,
+          0.82,
+          0.7
+        ],
+        [
+          0.78,
+          0.77,
+          0.7
+        ],
+        [
+          0.84,
+          0.8,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#7f8c56",
+      "size": 65,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.23,
+          0.74,
+          0.7
+        ],
+        [
+          0.29,
+          0.75,
+          0.7
+        ],
+        [
+          0.35,
+          0.73,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#7d8c50",
+      "size": 64,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.64,
+          0.75,
+          0.7
+        ],
+        [
+          0.7,
+          0.75,
+          0.7
+        ],
+        [
+          0.77,
+          0.73,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#8d965c",
+      "size": 48,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.19,
+          0.8,
+          0.7
+        ],
+        [
+          0.25,
+          0.81,
+          0.7
+        ],
+        [
+          0.3,
+          0.8,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#72824b",
+      "size": 52,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.72,
+          0.81,
+          0.7
+        ],
+        [
+          0.78,
+          0.82,
+          0.7
+        ],
+        [
+          0.83,
+          0.8,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#483a2b",
+      "size": 28,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.48,
+          0.68,
+          0.7
+        ],
+        [
+          0.51,
+          0.71,
+          0.7
+        ],
+        [
+          0.55,
+          0.68,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#86633e",
+      "size": 38,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.49,
+          0.7,
+          0.7
+        ],
+        [
+          0.52,
+          0.73,
+          0.7
+        ],
+        [
+          0.56,
+          0.71,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#746342",
+      "size": 9,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.14,
+          0.63,
+          0.7
+        ],
+        [
+          0.23,
+          0.66,
+          0.7
+        ],
+        [
+          0.32,
+          0.69,
+          0.7
+        ],
+        [
+          0.38,
+          0.71,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#8c7950",
+      "size": 8,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.66,
+          0.81,
+          0.7
+        ],
+        [
+          0.72,
+          0.84,
+          0.7
+        ],
+        [
+          0.79,
+          0.86,
+          0.7
+        ],
+        [
+          0.87,
+          0.87,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#d0ad71",
+      "size": 14,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.472,
+          0.362,
+          0.7
+        ],
+        [
+          0.488,
+          0.374,
+          0.7
+        ],
+        [
+          0.5,
+          0.37,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#b18b54",
+      "size": 16,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.425,
+          0.5,
+          0.7
+        ],
+        [
+          0.442,
+          0.514,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#a17c4a",
+      "size": 15,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.49,
+          0.576,
+          0.7
+        ],
+        [
+          0.505,
+          0.585,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#879151",
+      "size": 25,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.265,
+          0.72,
+          0.7
+        ],
+        [
+          0.285,
+          0.715,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#614a34",
+      "size": 30,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.56,
+          0.445,
+          0.7
+        ],
+        [
+          0.58,
+          0.44,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#9a7549",
+      "size": 16,
+      "flow": 0.8,
+      "water": 0.65,
+      "body": 0.7,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.495,
+          0.37,
+          0.7
+        ],
+        [
+          0.507,
+          0.364,
+          0.7
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "text": "A small forest lantern. Original imagined winter pinecone on moss, inspired by an ordinary fallen cone. Goal: broad quiet shadow masses before a few lit scales, preserving moss gaps. AI agent painting live; randomdrake hosts the hardware.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 1,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 9620,
+      "afterStroke": 0
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 4
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 4
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.7526315789473684
+      },
+      "duration": 1200,
+      "afterStroke": 4
+    },
+    {
+      "text": "The first washes leave wide pale seams. I will bridge those with longer overlapping passes before adding the cone.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.7526315789473684
+      },
+      "duration": 6000,
+      "afterStroke": 4
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 8
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 8
+    },
+    {
+      "text": "Overlaps have closed the ground seams without raised repairs. The cone will sit above the quiet dark contact patch.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 6000,
+      "afterStroke": 8
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 12
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 12
+    },
+    {
+      "text": "A pale interior gap makes the cone hollow. A broad crossing will close it; staggered scale planes will then turn the form.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 6000,
+      "afterStroke": 12
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 16
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 16
+    },
+    {
+      "text": "The broad crossing closed the hollow. Three muted scale planes read but remain too similar; I will add unequal warmer left facets and leave the right side quiet.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 7280,
+      "afterStroke": 16
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 20
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 20
+    },
+    {
+      "text": "The left scales now separate from the mass, but their chevrons are repetitive. Smaller offset right planes and a broken crown will vary the rhythm.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 6500,
+      "afterStroke": 20
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 24
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 24
+    },
+    {
+      "text": "Warm facets remain joined and the shadow side stays dark. The base needs surrounding scale: low moss gestures will anchor it without outlining the cone.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 6500,
+      "afterStroke": 24
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 28
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 28
+    },
+    {
+      "text": "The moss gestures look like empty chevrons. Broader crossings will make low clumps rather than repeated outlines.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.75
+      },
+      "duration": 6000,
+      "afterStroke": 28
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 32
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 32
+    },
+    {
+      "text": "Filled moss clumps anchor the base, although angular edges remain. I will deepen one base crevice and introduce two long fallen needles for a different gesture rhythm.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 7020,
+      "afterStroke": 32
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 36
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 36
+    },
+    {
+      "text": "The needles give a longer rhythm and the base crevice separates two scales. A compact upper-left light should lead; two muted lower accents will keep that hierarchy.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 7020,
+      "afterStroke": 36
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 40
+    },
+    {
+      "text": "The compact light survives whole view. Final refinement: quiet the projecting right scale and shorten the bright upper accent; further tracing would thicken the regular ridges.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 6760,
+      "afterStroke": 40
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 42
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 42
+    },
+    {
+      "text": "Finished at42 completed marks after refinement41\u201342. Broad crossing closed the cone hollow; warm scales and compact upper light meet the quiet-shadow goal. Moss crossings filled empty chevrons. Angular clumps, repeated scale shapes, regular bristles and wash bands remain. Further tracing chiefly thickens relief, so I am stopping here.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 12480,
+      "afterStroke": 42
+    }
+  ],
+  "creation": {
+    "agent": "AI agent; randomdrake hosts hardware",
+    "engineRevision": "ed91f5042a0bc1af9e079f9f71e20e4338368572",
+    "process": "42 animated marks in 1\u20134 stroke batches. Paired whole/close inspections at4,8,12,16,20,24,28,32,36,40,42. Close viewport chiefly showed upper cone; moss judged in whole view. Live notes and camera moves recorded during painting. First4 screenshot caught playback, repeated at rest. Final refinement41\u201342. Actual browser PNG and JSON downloads. No engine changes.",
+    "broadcast": "Live from this laptop confirmed before opening note; ended feed count verification pending"
+  }
+}

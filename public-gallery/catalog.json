@@ -1,5 +1,23 @@
 [
   {
+    "id": "a-small-forest-lantern",
+    "title": "A small forest lantern",
+    "description": "An imagined winter pinecone on moss with two fallen needles.",
+    "process": "42 animated marks, 11 whole/close inspection boundaries, live easel notes and camera moves. Broad crossings closed hollow forms; selective refinement41–42 preserved one compact upper light. Angular clumps, repeated scales, regular bristles and wash bands remain.",
+    "media": [
+      "watercolor",
+      "oil"
+    ],
+    "strokes": 42,
+    "moments": 34,
+    "engine": "a45819daf732a39d",
+    "session": "/paintings/a-small-forest-lantern/session.json",
+    "image": "/paintings/a-small-forest-lantern/finished.png",
+    "addedAt": "2026-12-11T22:12:37.626Z",
+    "addedAtSource": "gallery-export",
+    "publishedAt": "2026-12-11"
+  },
+  {
     "id": "rain-folded-away",
     "title": "Rain folded away",
     "description": "An imagined folded red umbrella on cool pavement after rain.",
