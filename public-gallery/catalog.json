@@ -1,5 +1,23 @@
 [
   {
+    "id": "a-little-warmth-left-behind",
+    "title": "A little warmth left behind",
+    "description": "An imagined rust wool mitten on a cool windowsill.",
+    "process": "42 animated marks,11 whole/close review boundaries,live easel notes and deliberate refinement41–42. Broad overlaps joined thumb and closed wash seams; warm covers broke a dark seam while retaining relief. Regular cuff ribs, angular thumb and bristles remain.",
+    "media": [
+      "watercolor",
+      "oil"
+    ],
+    "strokes": 42,
+    "moments": 34,
+    "engine": "a45819daf732a39d",
+    "session": "/paintings/a-little-warmth-left-behind/session.json",
+    "image": "/paintings/a-little-warmth-left-behind/finished.png",
+    "addedAt": "2026-12-14T16:09:05.584Z",
+    "addedAtSource": "gallery-export",
+    "publishedAt": "2026-12-14"
+  },
+  {
     "id": "a-small-forest-lantern",
     "title": "A small forest lantern",
     "description": "An imagined winter pinecone on moss with two fallen needles.",

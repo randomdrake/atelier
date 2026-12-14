@@ -1,0 +1,1415 @@
+{
+  "version": 2,
+  "width": 900,
+  "height": 620,
+  "title": "A little warmth left behind",
+  "strokes": [
+    {
+      "medium": "watercolor",
+      "color": "#859ca0",
+      "size": 160,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.06,
+          0.15,
+          0.7
+        ],
+        [
+          0.94,
+          0.15,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "watercolor",
+      "color": "#788f96",
+      "size": 160,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.05,
+          0.36,
+          0.7
+        ],
+        [
+          0.95,
+          0.36,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "watercolor",
+      "color": "#607a87",
+      "size": 160,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.04,
+          0.59,
+          0.7
+        ],
+        [
+          0.96,
+          0.59,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "watercolor",
+      "color": "#4e6979",
+      "size": 160,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.04,
+          0.82,
+          0.7
+        ],
+        [
+          0.96,
+          0.82,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "watercolor",
+      "color": "#82999e",
+      "size": 160,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.03,
+          0.255,
+          0.7
+        ],
+        [
+          0.97,
+          0.255,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "watercolor",
+      "color": "#718a94",
+      "size": 160,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.03,
+          0.475,
+          0.7
+        ],
+        [
+          0.97,
+          0.475,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "watercolor",
+      "color": "#587484",
+      "size": 160,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.03,
+          0.7,
+          0.7
+        ],
+        [
+          0.97,
+          0.7,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "watercolor",
+      "color": "#3c5361",
+      "size": 65,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.24,
+          0.78,
+          0.7
+        ],
+        [
+          0.48,
+          0.8,
+          0.7
+        ],
+        [
+          0.72,
+          0.73,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#713d35",
+      "size": 120,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.38,
+          0.7,
+          0.7
+        ],
+        [
+          0.44,
+          0.5,
+          0.7
+        ],
+        [
+          0.53,
+          0.32,
+          0.7
+        ],
+        [
+          0.59,
+          0.29,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#874a38",
+      "size": 125,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.44,
+          0.69,
+          0.7
+        ],
+        [
+          0.51,
+          0.48,
+          0.7
+        ],
+        [
+          0.59,
+          0.33,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#763e32",
+      "size": 75,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.49,
+          0.61,
+          0.7
+        ],
+        [
+          0.65,
+          0.57,
+          0.7
+        ],
+        [
+          0.72,
+          0.46,
+          0.7
+        ],
+        [
+          0.71,
+          0.42,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#613c3b",
+      "size": 100,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.32,
+          0.76,
+          0.7
+        ],
+        [
+          0.45,
+          0.81,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#a65b3e",
+      "size": 110,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.4,
+          0.68,
+          0.7
+        ],
+        [
+          0.47,
+          0.5,
+          0.7
+        ],
+        [
+          0.55,
+          0.35,
+          0.7
+        ],
+        [
+          0.59,
+          0.31,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#995239",
+      "size": 105,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.48,
+          0.66,
+          0.7
+        ],
+        [
+          0.55,
+          0.5,
+          0.7
+        ],
+        [
+          0.6,
+          0.36,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#985039",
+      "size": 85,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.53,
+          0.58,
+          0.7
+        ],
+        [
+          0.63,
+          0.53,
+          0.7
+        ],
+        [
+          0.7,
+          0.43,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#8e503e",
+      "size": 95,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.34,
+          0.73,
+          0.7
+        ],
+        [
+          0.46,
+          0.76,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#bd7952",
+      "size": 65,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.39,
+          0.66,
+          0.7
+        ],
+        [
+          0.44,
+          0.52,
+          0.7
+        ],
+        [
+          0.51,
+          0.38,
+          0.7
+        ],
+        [
+          0.56,
+          0.32,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#ac6848",
+      "size": 65,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.46,
+          0.64,
+          0.7
+        ],
+        [
+          0.52,
+          0.48,
+          0.7
+        ],
+        [
+          0.59,
+          0.34,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#b4734e",
+      "size": 48,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.58,
+          0.55,
+          0.7
+        ],
+        [
+          0.64,
+          0.51,
+          0.7
+        ],
+        [
+          0.69,
+          0.44,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#693e38",
+      "size": 28,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.49,
+          0.69,
+          0.7
+        ],
+        [
+          0.53,
+          0.59,
+          0.7
+        ],
+        [
+          0.55,
+          0.54,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#9b593f",
+      "size": 38,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.52,
+          0.6,
+          0.7
+        ],
+        [
+          0.55,
+          0.55,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#c1865a",
+      "size": 38,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.33,
+          0.72,
+          0.7
+        ],
+        [
+          0.44,
+          0.76,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#a66a4d",
+      "size": 32,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.32,
+          0.76,
+          0.7
+        ],
+        [
+          0.44,
+          0.8,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#683f3a",
+      "size": 18,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.33,
+          0.79,
+          0.7
+        ],
+        [
+          0.44,
+          0.83,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#d09a69",
+      "size": 12,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.335,
+          0.735,
+          0.7
+        ],
+        [
+          0.325,
+          0.775,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#bf875c",
+      "size": 12,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.365,
+          0.745,
+          0.7
+        ],
+        [
+          0.355,
+          0.79,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#c49163",
+      "size": 12,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.397,
+          0.757,
+          0.7
+        ],
+        [
+          0.387,
+          0.801,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#ad7653",
+      "size": 12,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.429,
+          0.769,
+          0.7
+        ],
+        [
+          0.419,
+          0.813,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#c0865a",
+      "size": 11,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.44,
+          0.54,
+          0.7
+        ],
+        [
+          0.455,
+          0.56,
+          0.7
+        ],
+        [
+          0.475,
+          0.54,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#b47a51",
+      "size": 10,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.465,
+          0.49,
+          0.7
+        ],
+        [
+          0.48,
+          0.51,
+          0.7
+        ],
+        [
+          0.5,
+          0.49,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#ce9566",
+      "size": 23,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.51,
+          0.37,
+          0.7
+        ],
+        [
+          0.535,
+          0.335,
+          0.7
+        ],
+        [
+          0.56,
+          0.32,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#ac7050",
+      "size": 17,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.67,
+          0.46,
+          0.7
+        ],
+        [
+          0.69,
+          0.435,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#ac6848",
+      "size": 22,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.438,
+          0.55,
+          0.7
+        ],
+        [
+          0.456,
+          0.558,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#78483c",
+      "size": 10,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.395,
+          0.67,
+          0.7
+        ],
+        [
+          0.42,
+          0.6,
+          0.7
+        ],
+        [
+          0.45,
+          0.53,
+          0.7
+        ],
+        [
+          0.48,
+          0.46,
+          0.7
+        ],
+        [
+          0.515,
+          0.39,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#be8057",
+      "size": 14,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.405,
+          0.66,
+          0.7
+        ],
+        [
+          0.427,
+          0.6,
+          0.7
+        ],
+        [
+          0.452,
+          0.54,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#835342",
+      "size": 16,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.37,
+          0.744,
+          0.7
+        ],
+        [
+          0.366,
+          0.78,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#ad6947",
+      "size": 38,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.432,
+          0.57,
+          0.7
+        ],
+        [
+          0.45,
+          0.52,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#b16f4b",
+      "size": 35,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.48,
+          0.455,
+          0.7
+        ],
+        [
+          0.5,
+          0.415,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#a36344",
+      "size": 30,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.405,
+          0.65,
+          0.7
+        ],
+        [
+          0.42,
+          0.61,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#b67b53",
+      "size": 23,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.385,
+          0.74,
+          0.7
+        ],
+        [
+          0.408,
+          0.75,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#b57550",
+      "size": 26,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.509,
+          0.369,
+          0.7
+        ],
+        [
+          0.522,
+          0.351,
+          0.7
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#a86b4d",
+      "size": 18,
+      "flow": 0.78,
+      "body": 0.6,
+      "water": 0.75,
+      "tip": "round",
+      "duration": 1000,
+      "points": [
+        [
+          0.335,
+          0.759,
+          0.7
+        ],
+        [
+          0.329,
+          0.778,
+          0.7
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "text": "A little warmth left behind. Original imagined rust wool mitten on a cool windowsill, inspired by an ordinary winter glove. Goal: joined quiet shadow planes before a few lit stitches and one compact cuff light. AI agent painting live; randomdrake hosts the hardware.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 1,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 11180,
+      "afterStroke": 0
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 4
+    },
+    {
+      "text": "Four washes leave bright parallel seams. I will overlap the gaps before placing the mitten, keeping the ground thin.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 6000,
+      "afterStroke": 4
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 8
+    },
+    {
+      "text": "Overlap closed the white seams; soft horizontal bands remain. The shadow now supports a diagonal mitten.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 6000,
+      "afterStroke": 8
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 12
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 12
+    },
+    {
+      "text": "The body is joined, but the thumb is a thin angular branch. Broad rust overlaps will give it a padded base and join the cuff.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 6500,
+      "afterStroke": 12
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 16
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 16
+    },
+    {
+      "text": "The broad thumb overlap removes the branch-like gap. Raised regular bristles remain; I will develop a soft left light and quiet right fold.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 6000,
+      "afterStroke": 16
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 20
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 20
+    },
+    {
+      "text": "The left light reads, but the thumb fold is too dark and straight. I will soften its upper end and establish a ribbed cuff.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 6240,
+      "afterStroke": 20
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 24
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.7526315789473684
+      },
+      "duration": 1200,
+      "afterStroke": 24
+    },
+    {
+      "text": "The cuff has two bright bars. Short unequal ribs should break them into knitted structure without covering the quiet palm.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.7526315789473684
+      },
+      "duration": 6000,
+      "afterStroke": 24
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 28
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 28
+    },
+    {
+      "text": "Ribs break the cuff bars, but they are regular. I will reserve a quiet palm and place only two curved stitch gestures and a restrained upper light.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 7020,
+      "afterStroke": 28
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 32
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 32
+    },
+    {
+      "text": "The shoulder light stays compact at whole view; stitch chevrons are conspicuous. I will reduce the lower stitch and add a quiet seam with more sampled points.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 7020,
+      "afterStroke": 32
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 36
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 36
+    },
+    {
+      "text": "The sampled seam is smoother but too continuous and dark. I will interrupt it with broad warm planes; more tracing would make wool look cut.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 6500,
+      "afterStroke": 36
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 40
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 40
+    },
+    {
+      "text": "Warm interruptions turn the dark seam into broken stitches, retaining raised relief. Final refinement will shorten the shoulder light and mute the strongest cuff rib.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 6500,
+      "afterStroke": 40
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 42
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 42
+    },
+    {
+      "text": "Finished at42 completed marks after refinement41\u201342. Joined padded thumb and palm, broken stitches and compact upper light meet the quiet-plane goal. Overlaps closed wash seams and broadened the thumb; covers interrupted an overstrong seam while retaining relief. Regular cuff ribs, angular thumb, wash bands and bristles remain. Further tracing chiefly thickens repairs, so I am stopping here.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 14820,
+      "afterStroke": 42
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 1,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 42
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 1,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 42
+    }
+  ],
+  "creation": {
+    "method": "Original browser-painted study in animated batches of 1\u20134 strokes",
+    "inspectionBoundaries": [
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28,
+      32,
+      36,
+      40,
+      42
+    ],
+    "notes": "Live easel notes and camera moves; paired screenshots observed. Initial 4-mark view reached rest during capture. Early close snapshots sometimes caught camera transition;16 repeated at2x,20 onward explicit second state at2x. No screenshot files retained; actual exported PNG retained. Final refinement41\u201342. No engine changes.",
+    "inspiration": "An ordinary winter mitten; original imagined rust wool glove on cool windowsill",
+    "broadcast": "Live from this laptop confirmed before opening; ended feed verification follows export."
+  }
+}

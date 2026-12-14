@@ -24002,5 +24002,49 @@
     "source": "Agent observations from actual screenshots and full exported PNG; no human judgment supplied.",
     "humanRating": null
   }
+},
+{
+  "id": "a-little-warmth-left-behind",
+  "title": "A little warmth left behind",
+  "date": "2026-12-14",
+  "session": "examples/a-little-warmth-left-behind.json",
+  "finishedImage": "examples/previews/a-little-warmth-left-behind.png",
+  "media": [
+    "watercolor",
+    "oil"
+  ],
+  "goal": "Joined quiet shadow planes before sparse lit stitches and a compact light.",
+  "inspiration": {
+    "title": "An ordinary winter mitten",
+    "interpretation": "Original imagined rust wool mitten on a cool windowsill."
+  },
+  "observations": [
+    {
+      "afterStroke": 8,
+      "text": "Overlapping washes closed bright parallel seams; soft bands remain."
+    },
+    {
+      "afterStroke": 16,
+      "text": "Broad thumb overlap joined the branch-like initial shape into a padded silhouette."
+    },
+    {
+      "afterStroke": 40,
+      "text": "Warm covers interrupted overstrong continuous seam into broken stitches, retaining raised relief."
+    },
+    {
+      "afterStroke": 42,
+      "text": "Shortened upper light and muted cuff rib. Joined palm and thumb read; angular thumb, regular cuff ribs, bristles and wash bands remain. Further tracing chiefly thickens repairs."
+    }
+  ],
+  "evidence": [
+    "examples/previews/a-little-warmth-left-behind.png"
+  ],
+  "engineRevision": "46dce9da8c54d0489256f7fcf64b39c6c69f46a8",
+  "model": "GPT-6; precise variant unknown",
+  "nextExperiment": "Fixed palette/renderer: compare initially broken short seams against later interruption of a continuous seam; inspect equal oil load and size.",
+  "assessment": {
+    "source": "Agent observations from browser screenshots and full actual PNG; no human judgment supplied.",
+    "humanRating": null
+  }
 }
 ]
