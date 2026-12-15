@@ -1,5 +1,24 @@
 [
   {
+    "id": "a-small-permission-to-enter",
+    "title": "A small permission to enter",
+    "description": "An imagined old brass key on quiet indigo cloth.",
+    "process": "42 animated marks in small browser batches,11 whole/close review boundaries,live easel notes and camera moves. Final refinement41–42 quieted lower rim and shortened upper light. Raised shadow intrusion remains; ended broadcast acknowledged42 marks. Human ratings unset.",
+    "media": [
+      "watercolor",
+      "oil",
+      "acrylic"
+    ],
+    "strokes": 42,
+    "moments": 38,
+    "engine": "a45819daf732a39d",
+    "session": "/paintings/a-small-permission-to-enter/session.json",
+    "image": "/paintings/a-small-permission-to-enter/finished.png",
+    "addedAt": "2026-12-15T20:11:00.778Z",
+    "addedAtSource": "gallery-export",
+    "publishedAt": "2026-12-15"
+  },
+  {
     "id": "a-little-warmth-left-behind",
     "title": "A little warmth left behind",
     "description": "An imagined rust wool mitten on a cool windowsill.",

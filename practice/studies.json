@@ -24046,5 +24046,50 @@
     "source": "Agent observations from browser screenshots and full actual PNG; no human judgment supplied.",
     "humanRating": null
   }
+},
+{
+  "id": "a-small-permission-to-enter",
+  "title": "A small permission to enter",
+  "date": "2026-12-15",
+  "session": "examples/a-small-permission-to-enter.json",
+  "finishedImage": "examples/previews/a-small-permission-to-enter.png",
+  "media": [
+    "watercolor",
+    "oil",
+    "acrylic"
+  ],
+  "goal": "Joined metal planes, open bow center, one compact upper light.",
+  "inspiration": {
+    "title": "An ordinary old door key",
+    "interpretation": "Original imagined brass key on indigo cloth."
+  },
+  "observations": [
+    {
+      "afterStroke": 8,
+      "text": "Overlapping washes closed pale seams; horizontal wash bands remain."
+    },
+    {
+      "afterStroke": 24,
+      "text": "Bow stays open and teeth read. Repeated blue covers barely changed the shadow intrusion."
+    },
+    {
+      "afterStroke": 32,
+      "text": "Acrylic cover barely changed raised oil stub; layered comparison uncontrolled."
+    },
+    {
+      "afterStroke": 42,
+      "text": "Final lower rim cover and shorter upper light keep focal hierarchy. Faceted bow, raised blue repairs, dark intrusion, wash bands and regular bristles remain. Further tracing chiefly adds relief."
+    }
+  ],
+  "evidence": [
+    "examples/previews/a-small-permission-to-enter.png"
+  ],
+  "engineRevision": "fee714fe4ad5b4d6bd73d52c503a10af69e75f72",
+  "model": "GPT-6; precise variant unknown",
+  "nextExperiment": "Reserve bow opening before shadow; compare matched oil and acrylic cover swatches separately from painting.",
+  "assessment": {
+    "source": "Agent screenshot observations; no human judgment supplied.",
+    "humanRating": null
+  }
 }
 ]
