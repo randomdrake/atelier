@@ -24135,5 +24135,49 @@
     "source": "Agent observations from actual whole/close browser screenshots and exported PNG; no human judgment supplied.",
     "humanRating": null
   }
+},
+{
+  "id": "a-small-voyage-in-green",
+  "title": "A small voyage in green",
+  "date": "2026-12-21",
+  "session": "examples/a-small-voyage-in-green.json",
+  "finishedImage": "examples/previews/a-small-voyage-in-green.png",
+  "media": [
+    "watercolor",
+    "oil"
+  ],
+  "goal": "Broad thin shadow before joined paper planes and one compact fold light.",
+  "inspiration": {
+    "title": "An ordinary folded paper toy",
+    "interpretation": "Original imagined paper boat on green water."
+  },
+  "observations": [
+    {
+      "afterStroke": 12,
+      "text": "Thin watercolor shadow supports hull without raised oil rail; paper planes hollow."
+    },
+    {
+      "afterStroke": 16,
+      "text": "Broad overlaps closed hollow hull and central fold."
+    },
+    {
+      "afterStroke": 36,
+      "text": "Inner seam too dark and continuous; tip extensions remain tablike."
+    },
+    {
+      "afterStroke": 42,
+      "text": "Warm covers shortened seam; compact fold light survives whole view. Regular bristles, rounded tips, faceted hull and wash bands remain. Further covers mainly add relief."
+    }
+  ],
+  "evidence": [
+    "examples/previews/a-small-voyage-in-green.png"
+  ],
+  "engineRevision": "64cc46458908fe7755a9d7169b66f625bbbeebec",
+  "model": "GPT-6; precise variant unknown",
+  "nextExperiment": "Compare same paper planes in thin acrylic and oil with fixed palette and size.",
+  "assessment": {
+    "source": "Agent whole/close screenshot observations; no human judgment.",
+    "humanRating": null
+  }
 }
 ]

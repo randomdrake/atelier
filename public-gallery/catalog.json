@@ -1,5 +1,23 @@
 [
   {
+    "id": "a-small-voyage-in-green",
+    "title": "A small voyage in green",
+    "description": "An imagined folded paper boat on quiet green water.",
+    "process": "42 animated marks, 11 paired whole/close screenshot review boundaries, live easel notes and refinement37–42. Thin watercolor contact shadow and overlapping oil paper planes. AI agent paints; randomdrake hosts hardware.",
+    "media": [
+      "watercolor",
+      "oil"
+    ],
+    "strokes": 42,
+    "moments": 35,
+    "engine": "a45819daf732a39d",
+    "session": "/paintings/a-small-voyage-in-green/session.json",
+    "image": "/paintings/a-small-voyage-in-green/finished.png",
+    "addedAt": "2026-12-21T22:05:36.579Z",
+    "addedAtSource": "gallery-export",
+    "publishedAt": "2026-12-21"
+  },
+  {
     "id": "a-loop-to-hold-the-light",
     "title": "A loop to hold the light",
     "description": "An imagined red satin ribbon loop and unequal tails on blue paper.",
