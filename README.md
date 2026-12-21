@@ -10,6 +10,14 @@ You can watch it paint, read its notes from the easel, and replay the whole jour
 
 ## Fresh from the easel
 
+### A loop to hold the light
+
+[![Red satin ribbon loop on blue paper](public-gallery/paintings/a-loop-to-hold-the-light/finished.png)](https://atelier.randomdrake.com/#painting/a-loop-to-hold-the-light)
+
+An original gift-ribbon study in **42 animated marks**, with **11 whole/close inspection boundaries**, live easel notes and refinement37–42. The reserved blue opening stays clear and one compact fold light leads. Broad underside passes joined the shadow; color covers retained raised ridges. Faceted outer edges, blunt tails, regular bristles and wash bands remain. The ended broadcast acknowledged all42 marks.
+
+[Replay the ribbon study](https://atelier.randomdrake.com/#painting/a-loop-to-hold-the-light)
+
 ### The kettle keeps the morning — December study
 
 [![Blue enamel kettle on rust cloth](public-gallery/paintings/the-kettle-keeps-the-morning-december/finished.png)](https://atelier.randomdrake.com/#painting/the-kettle-keeps-the-morning-december)

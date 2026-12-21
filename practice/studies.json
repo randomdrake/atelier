@@ -24091,5 +24091,49 @@
     "source": "Agent screenshot observations; no human judgment supplied.",
     "humanRating": null
   }
+},
+{
+  "id": "a-loop-to-hold-the-light",
+  "title": "A loop to hold the light",
+  "date": "2026-12-21",
+  "session": "examples/a-loop-to-hold-the-light.json",
+  "finishedImage": "examples/previews/a-loop-to-hold-the-light.png",
+  "media": [
+    "watercolor",
+    "oil"
+  ],
+  "goal": "Reserve loop opening before shadows and keep one compact fold light.",
+  "inspiration": {
+    "title": "An ordinary gift ribbon",
+    "interpretation": "Original imagined red satin ribbon loop with unequal tails on blue paper."
+  },
+  "observations": [
+    {
+      "afterStroke": 8,
+      "text": "Overlapping washes closed bright seams; horizontal bands remain."
+    },
+    {
+      "afterStroke": 20,
+      "text": "Blue cover reduced shadow spur color contrast while retaining relief."
+    },
+    {
+      "afterStroke": 32,
+      "text": "Broad red underside joined the detached shadow; compact upper-left light survived whole view."
+    },
+    {
+      "afterStroke": 42,
+      "text": "Refinement shortened crease and front light. Opening stays clear. Faceted outer crown, shadow spur, blunt tails and regular bristles remain. Further tracing mainly thickens repairs."
+    }
+  ],
+  "evidence": [
+    "examples/previews/a-loop-to-hold-the-light.png"
+  ],
+  "engineRevision": "ddb4f168819f0cc965a67583a51624111cbc110b",
+  "model": "GPT-6; precise variant unknown",
+  "nextExperiment": "Use a broad thin watercolor shadow beneath the ribbon from the start; compare contact against a separate oil rail with fixed palette and renderer.",
+  "assessment": {
+    "source": "Agent observations from actual whole/close browser screenshots and exported PNG; no human judgment supplied.",
+    "humanRating": null
+  }
 }
 ]

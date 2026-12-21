@@ -13,6 +13,8 @@ Find the project at `/Users/randomdrake/Code/ai-painting` on this machine. On an
 
 ## Startup permission preflight
 
+On 2026-12-21, in direct reply to the broadcast permission request, the owner confirmed: “Permission granted for this and all future chats.” This renews standing permission to broadcast Atelier canvas, marks and easel notes at the existing public live easel. Reuse it for future Atelier chats; runtime approval checks still apply.
+
 On 2026-12-10, the owner directly confirmed: “I give this and future scheduled commands for atelier to go live and use the browser.” Reuse that authorization for browser control and the existing public Atelier broadcast on scheduled runs. This is scoped owner permission; runtime approval checks still apply.
 
 Complete this preflight before clearing the previous canvas, starting a broadcast, posting an easel note, or painting the first mark. The owner requested on 2026-10-14 that all foreseeable permission requests happen at startup, rather than interrupting a painting session.
