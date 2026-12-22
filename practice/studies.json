@@ -24259,5 +24259,55 @@
     "source": "Agent screenshot observations; no human judgment.",
     "humanRating": null
   }
+},
+{
+  "id": "where-the-cold-water-passes",
+  "title": "Where the cold water passes",
+  "date": "2026-12-22",
+  "session": "examples/where-the-cold-water-passes.json",
+  "finishedImage": "examples/previews/where-the-cold-water-passes.png",
+  "media": [
+    "watercolor",
+    "oil",
+    "acrylic"
+  ],
+  "goal": "Reserve the arch opening and join broad stone planes before sparse snow lights.",
+  "inspiration": {
+    "title": "Ordinary masonry footbridges",
+    "interpretation": "Original imagined winter stone bridge over a narrow blue stream with bare trees."
+  },
+  "observations": [
+    {
+      "afterStroke": 20,
+      "text": "Broad side planes joined the narrow crown and dark arch rail while preserving the water opening."
+    },
+    {
+      "afterStroke": 28,
+      "text": "Broad overlaps filled ribbonlike snow banks; regular bristle patterns remain."
+    },
+    {
+      "afterStroke": 77,
+      "text": "Short acrylic crown light stayed subtle over existing ridges. Loaded oil light at78 was brighter; changed load/body confound comparison."
+    },
+    {
+      "afterStroke": 104,
+      "text": "Broad muted stone pass joined isolated warm daubs. Small color covers often enlarged raised repairs rather than erasing them."
+    },
+    {
+      "afterStroke": 112,
+      "text": "Arch remains open, connected masonry and crown light lead. Final refinement quieted stream bars, buried reed bases and flattened bridge feet. Snow ribbons, angular trees, rounded stones, water tabs and regular bristles remain; more tracing chiefly thickens passages."
+    }
+  ],
+  "evidence": [
+    "examples/previews/where-the-cold-water-passes.png",
+    "examples/where-the-cold-water-passes.json"
+  ],
+  "engineRevision": "a42f5346aabb94aec55fa904b8e1fdcf4436e03d",
+  "model": "GPT-6; precise variant unknown",
+  "nextExperiment": "Compare one broad and several small cover strokes over the same raised ground at fixed palette, load, body and renderer.",
+  "assessment": {
+    "source": "Agent observations from actual whole/close browser screenshots and exported PNG; no human judgment supplied.",
+    "humanRating": null
+  }
 }
 ]

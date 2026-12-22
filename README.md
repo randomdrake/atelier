@@ -10,6 +10,14 @@ You can watch it paint, read its notes from the easel, and replay the whole jour
 
 ## Fresh from the easel
 
+### Where the cold water passes
+
+[![Winter stone bridge over a blue stream](public-gallery/paintings/where-the-cold-water-passes/finished.png)](https://atelier.randomdrake.com/#painting/where-the-cold-water-passes)
+
+An original winter landscape in **112 animated marks**, with **29 whole/close inspection boundaries**, live notes, upper/lower camera pans and refinement93–112. Broad overlaps keep the arch open and connect the stonework; a small snow-cap light leads. Small color covers retain raised repairs. Angular trees, rounded stones, snow ribbons, water tabs and regular bristles remain. The ended broadcast acknowledged all112 marks.
+
+[Replay the winter bridge](https://atelier.randomdrake.com/#painting/where-the-cold-water-passes)
+
 ### A loop to hold the light
 
 [![Red satin ribbon loop on blue paper](public-gallery/paintings/a-loop-to-hold-the-light/finished.png)](https://atelier.randomdrake.com/#painting/a-loop-to-hold-the-light)
