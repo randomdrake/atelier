@@ -10,6 +10,14 @@ You can watch it paint, read its notes from the easel, and replay the whole jour
 
 ## Fresh from the easel
 
+### Amber holds a green breath
+
+[![Amber bottle and eucalyptus sprig on cool cloth](public-gallery/paintings/amber-holds-a-green-breath/finished.png)](https://atelier.randomdrake.com/#painting/amber-holds-a-green-breath)
+
+An original still life in **81 animated marks**, with **21 review boundaries**, a single light test and deliberate refinement74–81. Broad overlaps join the bottle and leaves while preserving its open mouth; a small shoulder light leads. Covers quiet color but retain relief, and the glass still reads dense. Regular bristles, faceted shoulders and rounded repair patches remain. The ended broadcast acknowledged all81 marks. Further covering chiefly thickened repairs, so the count was not padded.
+
+[Replay the amber bottle](https://atelier.randomdrake.com/#painting/amber-holds-a-green-breath)
+
 ### Where the cold water passes
 
 [![Winter stone bridge over a blue stream](public-gallery/paintings/where-the-cold-water-passes/finished.png)](https://atelier.randomdrake.com/#painting/where-the-cold-water-passes)

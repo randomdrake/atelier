@@ -1,5 +1,23 @@
 [
   {
+    "id": "amber-holds-a-green-breath",
+    "title": "Amber holds a green breath",
+    "description": "An imagined amber glass bottle, eucalyptus sprig and fallen leaf on cool cloth.",
+    "process": "Painted in animated 1–4-stroke browser batches across 21 review boundaries, with20 whole/close pairs and a failed close framing at12 corrected at16. Live notes, upper/lower camera views, single light test57 and refinement74–81. Full portable PNG and actual replay exported. Broad overlaps join forms; color covers retain relief and glass remains dense. Ended broadcast acknowledged81. Final pair retained; earlier screenshots observed only. Human ratings unset.",
+    "media": [
+      "watercolor",
+      "oil"
+    ],
+    "strokes": 81,
+    "moments": 71,
+    "engine": "a45819daf732a39d",
+    "session": "/paintings/amber-holds-a-green-breath/session.json",
+    "image": "/paintings/amber-holds-a-green-breath/finished.png",
+    "addedAt": "2026-12-22T22:17:10.365Z",
+    "addedAtSource": "gallery-export",
+    "publishedAt": "2026-12-22"
+  },
+  {
     "id": "where-the-cold-water-passes",
     "title": "Where the cold water passes",
     "description": "An imagined winter stone footbridge over a narrow blue stream, framed by bare trees and snow banks.",

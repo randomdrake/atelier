@@ -24309,5 +24309,55 @@
     "source": "Agent observations from actual whole/close browser screenshots and exported PNG; no human judgment supplied.",
     "humanRating": null
   }
+},
+{
+  "id": "amber-holds-a-green-breath",
+  "title": "Amber holds a green breath",
+  "date": "2026-12-22",
+  "session": "examples/amber-holds-a-green-breath.json",
+  "finishedImage": "examples/previews/amber-holds-a-green-breath.png",
+  "media": [
+    "watercolor",
+    "oil"
+  ],
+  "goal": "Join broad glass planes while preserving a clear neck opening and one restrained reflected light.",
+  "inspiration": {
+    "title": "Ordinary windowsill still life",
+    "interpretation": "Ordinary windowsill still life; original imagined amber bottle, eucalyptus sprig and fallen leaf on cool cloth."
+  },
+  "observations": [
+    {
+      "afterStroke": 16,
+      "text": "Broad overlapping amber passes closed the hollow body between narrow side rails."
+    },
+    {
+      "afterStroke": 44,
+      "text": "Curved base joined body; internal green stem became an overly strong stripe."
+    },
+    {
+      "afterStroke": 48,
+      "text": "Fixed-load/body amber covers reduced green contrast but retained relief. Broad lower cover joined more evenly than separate small patches; different underlying ground confounds comparison."
+    },
+    {
+      "afterStroke": 57,
+      "text": "One short loaded shoulder light survived whole view quietly; right reflected bar still competed and was muted."
+    },
+    {
+      "afterStroke": 81,
+      "text": "Final broad passes quieted front patch, lower reflection and fallen-leaf light. Mouth and blue gaps remain clear. Glass still reads dense; raised repairs, regular bristles, faceted shoulders and wash bands remain. Further covering chiefly thickens surface."
+    }
+  ],
+  "evidence": [
+    "examples/previews/amber-holds-a-green-breath.png",
+    "artifacts/amber-holds-a-green-breath/81-whole.jpg",
+    "artifacts/amber-holds-a-green-breath/81-close.jpg"
+  ],
+  "engineRevision": "5fc22a81fd9f36ab0d03c9fa23db3b23c6f46352",
+  "model": "GPT-6; precise variant unknown",
+  "nextExperiment": "Compare thin acrylic and watercolor glass planes at fixed palette before opaque corrections.",
+  "assessment": {
+    "source": "Agent observations from actual whole/close screenshots and exported PNG; no human judgment.",
+    "humanRating": null
+  }
 }
 ]
