@@ -24219,5 +24219,45 @@
     "source": "Agent whole/close screenshot observations; no human judgment.",
     "humanRating": null
   }
+},
+{
+  "id": "winter-keeps-a-little-sun",
+  "title": "Winter keeps a little sun",
+  "date": "2026-12-22",
+  "session": "examples/winter-keeps-a-little-sun.json",
+  "finishedImage": "examples/previews/winter-keeps-a-little-sun.png",
+  "media": [
+    "watercolor",
+    "oil"
+  ],
+  "goal": "Broad joined fruit planes, thin contact shadow and compact shoulder light.",
+  "inspiration": {
+    "title": "Ordinary winter persimmon",
+    "interpretation": "Original imagined fruit and curled leaf on plum cloth."
+  },
+  "observations": [
+    {
+      "afterStroke": 16,
+      "text": "Broad center pass closed fruit hole."
+    },
+    {
+      "afterStroke": 28,
+      "text": "Broad leaf pass filled hollow center; dark curl too continuous."
+    },
+    {
+      "afterStroke": 42,
+      "text": "Compact shoulder light leads; color covers quiet repairs but retain raised relief. Thin watercolor contact stays flat. Faceted silhouette, blunt calyx, regular bristles and wash bands remain. Further tracing chiefly thickens repairs."
+    }
+  ],
+  "evidence": [
+    "examples/previews/winter-keeps-a-little-sun.png"
+  ],
+  "engineRevision": "41ba3766885dcba66c7d6b08df93b2dfe8c9b694",
+  "model": "GPT-6; precise variant unknown",
+  "nextExperiment": "Compare matched oil and acrylic broad planes before small corrections.",
+  "assessment": {
+    "source": "Agent screenshot observations; no human judgment.",
+    "humanRating": null
+  }
 }
 ]
