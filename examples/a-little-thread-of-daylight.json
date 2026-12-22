@@ -1,0 +1,1584 @@
+{
+  "version": 2,
+  "width": 900,
+  "height": 620,
+  "title": "A little thread of daylight",
+  "strokes": [
+    {
+      "medium": "watercolor",
+      "color": "#86928d",
+      "size": 160,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.02,
+          0.12,
+          0.8
+        ],
+        [
+          0.98,
+          0.12,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "watercolor",
+      "color": "#72878b",
+      "size": 160,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.98,
+          0.38,
+          0.8
+        ],
+        [
+          0.02,
+          0.38,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "watercolor",
+      "color": "#798c8b",
+      "size": 160,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.02,
+          0.65,
+          0.8
+        ],
+        [
+          0.98,
+          0.65,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "watercolor",
+      "color": "#939b8d",
+      "size": 160,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.98,
+          0.91,
+          0.8
+        ],
+        [
+          0.02,
+          0.91,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "watercolor",
+      "color": "#85958f",
+      "size": 160,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.02,
+          0.25,
+          0.8
+        ],
+        [
+          0.98,
+          0.25,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "watercolor",
+      "color": "#7d9290",
+      "size": 160,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.98,
+          0.51,
+          0.8
+        ],
+        [
+          0.02,
+          0.51,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "watercolor",
+      "color": "#8a9890",
+      "size": 160,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.02,
+          0.78,
+          0.8
+        ],
+        [
+          0.98,
+          0.78,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "watercolor",
+      "color": "#90998a",
+      "size": 90,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.02,
+          0.02,
+          0.8
+        ],
+        [
+          0.98,
+          0.03,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "watercolor",
+      "color": "#4e6571",
+      "size": 70,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.32,
+          0.73,
+          0.8
+        ],
+        [
+          0.45,
+          0.77,
+          0.8
+        ],
+        [
+          0.65,
+          0.76,
+          0.8
+        ],
+        [
+          0.77,
+          0.7,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#795940",
+      "size": 110,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.43,
+          0.33,
+          0.8
+        ],
+        [
+          0.43,
+          0.62,
+          0.8
+        ],
+        [
+          0.46,
+          0.68,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#9a704b",
+      "size": 115,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.52,
+          0.31,
+          0.8
+        ],
+        [
+          0.52,
+          0.65,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#ac8154",
+      "size": 100,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.59,
+          0.34,
+          0.8
+        ],
+        [
+          0.59,
+          0.63,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#795a40",
+      "size": 45,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.37,
+          0.66,
+          0.8
+        ],
+        [
+          0.39,
+          0.71,
+          0.8
+        ],
+        [
+          0.48,
+          0.74,
+          0.8
+        ],
+        [
+          0.59,
+          0.73,
+          0.8
+        ],
+        [
+          0.66,
+          0.68,
+          0.8
+        ],
+        [
+          0.63,
+          0.64,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#b58a57",
+      "size": 65,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.37,
+          0.3,
+          0.8
+        ],
+        [
+          0.42,
+          0.26,
+          0.8
+        ],
+        [
+          0.52,
+          0.25,
+          0.8
+        ],
+        [
+          0.62,
+          0.28,
+          0.8
+        ],
+        [
+          0.65,
+          0.33,
+          0.8
+        ],
+        [
+          0.6,
+          0.37,
+          0.8
+        ],
+        [
+          0.48,
+          0.38,
+          0.8
+        ],
+        [
+          0.39,
+          0.35,
+          0.8
+        ],
+        [
+          0.37,
+          0.3,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#aa7b4a",
+      "size": 50,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.4,
+          0.67,
+          0.8
+        ],
+        [
+          0.46,
+          0.7,
+          0.8
+        ],
+        [
+          0.57,
+          0.7,
+          0.8
+        ],
+        [
+          0.63,
+          0.67,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#c09a68",
+      "size": 60,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.43,
+          0.3,
+          0.8
+        ],
+        [
+          0.5,
+          0.29,
+          0.8
+        ],
+        [
+          0.59,
+          0.31,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#35596b",
+      "size": 80,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.42,
+          0.43,
+          0.8
+        ],
+        [
+          0.5,
+          0.46,
+          0.8
+        ],
+        [
+          0.59,
+          0.43,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#47788a",
+      "size": 85,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.42,
+          0.52,
+          0.8
+        ],
+        [
+          0.5,
+          0.55,
+          0.8
+        ],
+        [
+          0.59,
+          0.52,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#598c99",
+      "size": 70,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.42,
+          0.6,
+          0.8
+        ],
+        [
+          0.5,
+          0.62,
+          0.8
+        ],
+        [
+          0.59,
+          0.59,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#493c32",
+      "size": 22,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.497,
+          0.311,
+          0.8
+        ],
+        [
+          0.51,
+          0.307,
+          0.8
+        ],
+        [
+          0.525,
+          0.315,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#68939a",
+      "size": 45,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.55,
+          0.41,
+          0.8
+        ],
+        [
+          0.565,
+          0.5,
+          0.8
+        ],
+        [
+          0.56,
+          0.61,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#3a657b",
+      "size": 9,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.59,
+          0.59,
+          0.8
+        ],
+        [
+          0.64,
+          0.66,
+          0.8
+        ],
+        [
+          0.71,
+          0.72,
+          0.8
+        ],
+        [
+          0.8,
+          0.73,
+          0.8
+        ],
+        [
+          0.84,
+          0.79,
+          0.8
+        ],
+        [
+          0.79,
+          0.84,
+          0.8
+        ],
+        [
+          0.68,
+          0.84,
+          0.8
+        ],
+        [
+          0.62,
+          0.79,
+          0.8
+        ],
+        [
+          0.64,
+          0.75,
+          0.8
+        ],
+        [
+          0.71,
+          0.76,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#b38a58",
+      "size": 36,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.4,
+          0.29,
+          0.8
+        ],
+        [
+          0.43,
+          0.27,
+          0.8
+        ],
+        [
+          0.48,
+          0.26,
+          0.8
+        ],
+        [
+          0.53,
+          0.26,
+          0.8
+        ],
+        [
+          0.58,
+          0.27,
+          0.8
+        ],
+        [
+          0.62,
+          0.3,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#cfac76",
+      "size": 24,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.4,
+          0.32,
+          0.8
+        ],
+        [
+          0.42,
+          0.34,
+          0.8
+        ],
+        [
+          0.46,
+          0.35,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#72989c",
+      "size": 12,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.43,
+          0.46,
+          0.8
+        ],
+        [
+          0.47,
+          0.475,
+          0.8
+        ],
+        [
+          0.52,
+          0.478,
+          0.8
+        ],
+        [
+          0.57,
+          0.465,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#537c88",
+      "size": 13,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.43,
+          0.54,
+          0.8
+        ],
+        [
+          0.48,
+          0.555,
+          0.8
+        ],
+        [
+          0.54,
+          0.55,
+          0.8
+        ],
+        [
+          0.58,
+          0.535,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#83a3a1",
+      "size": 11,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.44,
+          0.6,
+          0.8
+        ],
+        [
+          0.48,
+          0.613,
+          0.8
+        ],
+        [
+          0.53,
+          0.61,
+          0.8
+        ],
+        [
+          0.57,
+          0.6,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#b28c5e",
+      "size": 40,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.44,
+          0.29,
+          0.8
+        ],
+        [
+          0.47,
+          0.28,
+          0.8
+        ],
+        [
+          0.51,
+          0.278,
+          0.8
+        ],
+        [
+          0.55,
+          0.284,
+          0.8
+        ],
+        [
+          0.59,
+          0.3,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#4c7480",
+      "size": 22,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.43,
+          0.462,
+          0.8
+        ],
+        [
+          0.47,
+          0.477,
+          0.8
+        ],
+        [
+          0.5,
+          0.48,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#57818a",
+      "size": 22,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.5,
+          0.61,
+          0.8
+        ],
+        [
+          0.54,
+          0.606,
+          0.8
+        ],
+        [
+          0.575,
+          0.593,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#e0bd82",
+      "size": 17,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.395,
+          0.318,
+          0.8
+        ],
+        [
+          0.41,
+          0.334,
+          0.8
+        ],
+        [
+          0.435,
+          0.343,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#997044",
+      "size": 30,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.59,
+          0.7,
+          0.8
+        ],
+        [
+          0.62,
+          0.683,
+          0.8
+        ],
+        [
+          0.635,
+          0.666,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#557c86",
+      "size": 15,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.575,
+          0.575,
+          0.8
+        ],
+        [
+          0.59,
+          0.605,
+          0.8
+        ],
+        [
+          0.62,
+          0.64,
+          0.8
+        ],
+        [
+          0.65,
+          0.665,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#b58c58",
+      "size": 12,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.43,
+          0.685,
+          0.8
+        ],
+        [
+          0.48,
+          0.703,
+          0.8
+        ],
+        [
+          0.54,
+          0.705,
+          0.8
+        ],
+        [
+          0.58,
+          0.69,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#997246",
+      "size": 10,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.56,
+          0.285,
+          0.8
+        ],
+        [
+          0.585,
+          0.298,
+          0.8
+        ],
+        [
+          0.6,
+          0.315,
+          0.8
+        ],
+        [
+          0.585,
+          0.33,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#789799",
+      "size": 6,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.73,
+          0.73,
+          0.8
+        ],
+        [
+          0.78,
+          0.734,
+          0.8
+        ],
+        [
+          0.805,
+          0.745,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#b48d5e",
+      "size": 24,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.565,
+          0.295,
+          0.8
+        ],
+        [
+          0.59,
+          0.31,
+          0.8
+        ],
+        [
+          0.595,
+          0.33,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#537c86",
+      "size": 24,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.48,
+          0.48,
+          0.8
+        ],
+        [
+          0.51,
+          0.484,
+          0.8
+        ],
+        [
+          0.535,
+          0.478,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#527985",
+      "size": 20,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.585,
+          0.59,
+          0.8
+        ],
+        [
+          0.6,
+          0.617,
+          0.8
+        ],
+        [
+          0.62,
+          0.638,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#a47b4d",
+      "size": 23,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.44,
+          0.694,
+          0.8
+        ],
+        [
+          0.48,
+          0.708,
+          0.8
+        ],
+        [
+          0.52,
+          0.71,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#be9662",
+      "size": 18,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.435,
+          0.345,
+          0.8
+        ],
+        [
+          0.45,
+          0.349,
+          0.8
+        ],
+        [
+          0.46,
+          0.35,
+          0.8
+        ]
+      ]
+    },
+    {
+      "medium": "oil",
+      "color": "#537d86",
+      "size": 20,
+      "flow": 0.85,
+      "body": 0.25,
+      "water": 0.65,
+      "tip": "round",
+      "duration": 1100,
+      "points": [
+        [
+          0.44,
+          0.601,
+          0.8
+        ],
+        [
+          0.465,
+          0.614,
+          0.8
+        ],
+        [
+          0.485,
+          0.616,
+          0.8
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "text": "A little thread of daylight. Original imagined wooden spool and loose blue thread, inspired by an ordinary sewing spool. Goal: broad thin contact shadow, joined cylindrical planes and one compact rim light. AI agent paints; randomdrake hosts the hardware.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 1,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 10140,
+      "afterStroke": 0
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 4
+    },
+    {
+      "text": "At4 pale wash seams interrupt the ground. Overlapping passes will join them before the thin contact shadow and wooden form.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 1,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 6000,
+      "afterStroke": 4
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 8
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.7526315789473684
+      },
+      "duration": 1200,
+      "afterStroke": 8
+    },
+    {
+      "text": "At8 the ground is continuous with bands retained. A broad thin shadow will sit below a warm upright spool; overlapping body planes will fill rather than outline it.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 1,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 7280,
+      "afterStroke": 8
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 12
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 12
+    },
+    {
+      "text": "At12 broad planes are joined, but tops are scalloped and the shadow is detached. Two elliptical wooden flanges will organize the cylinder and touch its shadow.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 1,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 6760,
+      "afterStroke": 12
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 16
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 16
+    },
+    {
+      "text": "At16 the flanges establish a spool and the lower edge contacts its shadow. Faceted top and regular bristles remain. Blue winding will cross the central planes while preserving wooden ends.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 1,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 7800,
+      "afterStroke": 16
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 20
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 20
+    },
+    {
+      "text": "At20 the blue winding reads as three bands. A broader vertical light plane can unite their right side; a loose thread will lead into the empty foreground without closing its loop.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 1,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 8060,
+      "afterStroke": 20
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 24
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 24
+    },
+    {
+      "text": "At24 the winding light unites the bands, but the thread is polygonal and the rim light competes with strong texture. Short winding arcs and a quieter top plane will reduce the mechanical blocks.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 1,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 8580,
+      "afterStroke": 24
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 28
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 28
+    },
+    {
+      "text": "At28 the narrow winding arcs are too bright and evenly spaced. Broken midtone covers will shorten two arcs; one warm rim light should lead instead.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 1,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 6500,
+      "afterStroke": 28
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 32
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 32
+    },
+    {
+      "text": "At32 the warm rim leads, while shortened winding arcs still retain relief. I will connect the thread more gently to the winding and add quiet wood grain away from the light.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 1,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 8060,
+      "afterStroke": 32
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 36
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 36
+    },
+    {
+      "text": "At36 the new top grain is a conspicuous dark elbow. Final refinement will cover that accent, shorten the winding stripe and soften the thread attachment while preserving the open loop.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 1,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 7800,
+      "afterStroke": 36
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 40
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 40
+    },
+    {
+      "text": "At40 covers quieted the top elbow but retained ridges. Two final short midtones will compact the rim light and interrupt the low winding arc; more repairs would add relief.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 1,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 7540,
+      "afterStroke": 40
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 42
+    },
+    {
+      "kind": "look",
+      "camera": {
+        "zoom": 2,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 1200,
+      "afterStroke": 42
+    },
+    {
+      "text": "Finished at42 completed marks after refinement37\u201342 and paired whole/close review. Broad thin shadow supports a joined cylinder without a raised rail. Compact rim light leads and blue loop stays open. Covers quieted grain and stripes but retained relief; faceted flanges, angular thread, regular bristles and wash bands remain. Further tracing mainly thickens repairs. Next: compare densely sampled thread curves with the same thin oil and fixed palette.",
+      "kind": "notice",
+      "camera": {
+        "zoom": 1,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "duration": 15000,
+      "afterStroke": 42
+    }
+  ],
+  "creation": {
+    "process": "42 animated marks in batches of 1\u20134 (ten four-mark batches and two final marks), with whole/close screenshot review at 4,8,12,16,20,24,28,32,36,40,42. Screenshots observed but not retained. Whole screenshots cropped some top ground; close views showed upper detail with lower canvas below viewport. Live notes and camera moves recorded. Refinement37\u201342. Previous artwork preserved in committed PNG/JSON and Downloads before clearing. Live from this laptop confirmed before opening; ended public feed acknowledged42. No engine changes."
+  }
+}

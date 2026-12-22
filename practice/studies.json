@@ -24179,5 +24179,45 @@
     "source": "Agent whole/close screenshot observations; no human judgment.",
     "humanRating": null
   }
+},
+{
+  "id": "a-little-thread-of-daylight",
+  "title": "A little thread of daylight",
+  "date": "2026-12-22",
+  "session": "examples/a-little-thread-of-daylight.json",
+  "finishedImage": "examples/previews/a-little-thread-of-daylight.png",
+  "media": [
+    "watercolor",
+    "oil"
+  ],
+  "goal": "Broad thin contact shadow, joined cylindrical planes and one compact rim light.",
+  "inspiration": {
+    "title": "An ordinary wooden sewing spool",
+    "interpretation": "Original imagined spool of blue thread and open loose loop."
+  },
+  "observations": [
+    {
+      "afterStroke": 16,
+      "text": "Flanges establish spool and touch thin shadow."
+    },
+    {
+      "afterStroke": 24,
+      "text": "Broad vertical light unites blue bands; thread loop angular."
+    },
+    {
+      "afterStroke": 42,
+      "text": "Compact rim light leads. Covers quiet grain and stripes but retain relief. Faceted flanges, angular thread, regular bristles and wash bands remain. Further covers mainly thicken repairs."
+    }
+  ],
+  "evidence": [
+    "examples/previews/a-little-thread-of-daylight.png"
+  ],
+  "engineRevision": "29ad52dd2f64fd330f161a95a0d054e4d49d46b3",
+  "model": "GPT-6; precise variant unknown",
+  "nextExperiment": "Compare densely sampled thread curves using same thin oil, palette and renderer.",
+  "assessment": {
+    "source": "Agent whole/close screenshot observations; no human judgment.",
+    "humanRating": null
+  }
 }
 ]
